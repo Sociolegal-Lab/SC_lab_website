@@ -151,5 +151,17 @@
       "instagram": ""
     },
     "id": "7"
+  },
+  {
+    "status": "current",
+    "Chinese_name": "蔡高毅",
+    "English_name": "Edward Gao-Yi Chai",
+    "title": "Master’s student",
+    "photo": "/members/IMG_3758.JPG",
+    "email": "nm6151019@gs.ncku.edu.tw",
+    "bio": [],
+    "short_bio": "I am a Master’s student in the MS Degree Program in Intelligent Technology Systems at National Cheng Kung University with a B.S. in Psychology. My research interests center on quantitative data analysis, statistical modeling, simulation, and visual communication, supported by interdisciplinary research experience in public health, law, psychology, and medical education using Python, R, and NetLogo.",
+    "socials": null,
+    "id": "9"
   }
 ]
